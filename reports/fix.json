@@ -1,0 +1,6480 @@
+{
+  "site": "https://hilook.cctvs.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/about/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/10/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/11/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/12/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/13/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/14/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/15/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/16/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/17/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/18/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/19/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/2/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/20/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/21/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/22/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/23/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/24/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/25/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/26/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/27/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/28/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/29/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/3/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/30/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/31/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/32/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/33/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/34/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/35/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/36/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/37/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/38/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/39/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/4/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/40/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/41/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/42/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/43/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/44/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/45/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/46/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/47/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/48/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/49/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/5/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/6/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/7/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/8/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/9/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 73,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-barat-daya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-besar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-jaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-singkil",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-tamiang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-tenggara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-aceh-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-agam",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-alor",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ambon",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-asahan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-asmat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-badung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-balangan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-balikpapan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banda-aceh",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bandar-lampung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bandung-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bandung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banggai-kepulauan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banggai-laut",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banggai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangka-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangka-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangka-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangka",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangkalan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bangli",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banjar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banjarbaru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banjarmasin",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banjarnegara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bantaeng",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bantul",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banyuasin",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banyumas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-banyuwangi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-barito-kuala",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-barito-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-barito-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-barito-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-barru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-batam",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-batang-hari",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-batang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-batu-bara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-batu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bau-bau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bekasi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-belitung-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-belitung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-belu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bener-meriah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkalis",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkayang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkulu-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkulu-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkulu-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bengkulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-berau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-biak-numfor",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bima",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-binjai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bintan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bireuen",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bitung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-blitar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-blora",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-boalemo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bogor",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bojonegoro",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bolaang-mongondow-selatan",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bolaang-mongondow-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bolaang-mongondow-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bolaang-mongondow",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bombana",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bondowoso",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bone-bolango",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bone",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bontang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-boven-digoel",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-boyolali",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-brebes",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bukittinggi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buleleng",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bulukumba",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bulungan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-bungo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buol",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buru-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buton-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buton-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buton-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-buton",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ciamis",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-cianjur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-cilacap",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-cilegon",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-cimahi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-cirebon",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-dairi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-deiyai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-deli-serdang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-demak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-denpasar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-depok",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-dharmasraya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-dogiyai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-dompu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-donggala",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-dumai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-empat-lawang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ende",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-enrekang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-fakfak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-flores-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-garut",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gayo-lues",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gianyar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gorontalo-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gorontalo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gowa",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gresik",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-grobogan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gunung-kidul",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gunung-mas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-gunungsitoli",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-halmahera-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-halmahera-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-halmahera-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-halmahera-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-halmahera-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-hulu-sungai-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-hulu-sungai-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-hulu-sungai-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-humbang-hasundutan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-indragiri-hilir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-indragiri-hulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-indramayu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-intan-jaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jakarta-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jakarta-pusat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jakarta-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jakarta-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jakarta-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jambi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jayapura",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jayawijaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jember",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jembrana",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jeneponto",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jepara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jogja",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-jombang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kaimana",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kampar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kapuas-hulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kapuas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-karanganyar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-karangasem",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-karawang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-karimun",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-karo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-katingan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kaur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kayong-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kebumen",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kediri",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-keerom",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kendal",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kendari",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepahiang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-anambas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-aru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-mentawai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-meranti",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-sangihe",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-selayar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-seribu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-sula",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-talaud",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kepulauan-yapen",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kerinci",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ketapang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-klaten",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-klungkung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kolaka-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kolaka-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kolaka",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-konawe-kepulauan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-konawe-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-konawe-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-konawe",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kotabaru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kotamobagu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kotawaringin-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kotawaringin-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kuantan-singingi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kubu-raya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kudus",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kulon-progo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kuningan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kupang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kutai-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kutai-kartanegara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-kutai-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-labuhanbatu-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-labuhanbatu-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-labuhanbatu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lahat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lamandau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lamongan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lampung-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lampung-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lampung-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lampung-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lampung-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-landak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-langkat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-langsa",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lanny-jaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lebak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lebong",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lembata",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lhokseumawe",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lima-puluh-kota",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lingga",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lombok-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lombok-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lombok-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lombok-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lubuk-linggau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-lumajang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-luwu-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-luwu-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-luwu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-madiun",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-magelang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-magetan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mahakam-ulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-majalengka",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-majene",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-makassar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-malaka",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-malang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-malinau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-maluku-barat-daya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-maluku-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-maluku-tenggara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mamasa",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mamberamo-raya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mamberamo-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mamuju-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mamuju",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manado",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mandailing-natal",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manggarai-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manggarai-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manggarai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manokwari-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-manokwari",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mappi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-maros",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mataram",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-maybrat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-medan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-melawi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mempawah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-merangin",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-merauke",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mesuji",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-metro",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mimika",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-minahasa-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-minahasa-tenggara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-minahasa-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-minahasa",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-mojokerto",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-morowali-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-morowali",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-muara-enim",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-muaro-jambi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-muko-muko",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-muna-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-muna",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-murung-raya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-musi-banyuasin",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-musi-rawas-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-musi-rawas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nabire",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nagan-raya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nagekeo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-natuna",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nduga",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ngada",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nganjuk",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ngawi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nias-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nias-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nias-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nias",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-nunukan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ogan-ilir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ogan-komering-ilir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ogan-komering-ulu-selatan",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ogan-komering-ulu-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ogan-komering-ulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pacitan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang-lawas-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang-lawas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang-panjang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang-pariaman",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang-sidempuan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-padang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pagar-alam",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pakpak-bharat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-palangka-raya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-palembang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-palopo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-palu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pamekasan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pandeglang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pangandaran",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pangkajene-kepulauan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pangkal-pinang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-paniai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-parepare",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pariaman",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-parigi-moutong",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pasaman-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pasaman",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pasangkayu-mamuju-utara",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-paser",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pasuruan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pati",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-payakumbuh",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pegunungan-arfak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pegunungan-bintang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pekalongan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pekanbaru",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pelalawan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pemalang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pematang-siantar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-penajam-paser-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-penukal-abab-lematang-ilir",
+      "score": 66,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pesawaran",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pesisir-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pesisir-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pidie-jaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pidie",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pinrang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pohuwato",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-polewali-mandar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ponorogo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pontianak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-poso",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-prabumulih",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pringsewu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-probolinggo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pulang-pisau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pulau-morotai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-pulau-taliabu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-puncak-jaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-puncak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-purbalingga",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-purwakarta",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-purworejo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-raja-ampat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-rejang-lebong",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-rembang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-rokan-hilir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-rokan-hulu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-rote-ndao",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sabang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sabu-raijua",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-salatiga",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-samarinda",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sambas",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-samosir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sampang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sanggau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sarmi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sarolangun",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sawah-lunto",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sekadau",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-seluma",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-semarang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-seram-bagian-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-seram-bagian-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-serang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-serdang-bedagai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-seruyan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-siak",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sibolga",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sidenreng-rappang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sidoarjo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sigi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sijunjung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sikka",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-simalungun",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-simeulue",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-singkawang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sinjai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sintang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-situbondo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sleman",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-solok-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-solok",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-soppeng",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sorong-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sorong",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sragen",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-subang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-subulussalam",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sukabumi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sukamara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sukoharjo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumba-barat-daya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumba-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumba-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumba-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumbawa-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumbawa",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumedang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sumenep",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-sungaipenuh",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-supiori",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-surabaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-surakarta",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tabalong",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tabanan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-takalar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tambrauw",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tana-tidung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tana-toraja",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanah-bumbu",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanah-datar",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanah-laut",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tangerang-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tangerang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanggamus",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanjung-balai",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanjung-jabung-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanjung-jabung-timur",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tanjung-pinang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tapanuli-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tapanuli-tengah",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tapanuli-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tapin",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tarakan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tasikmalaya",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tebing-tinggi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tebo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tegal",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-teluk-bintuni",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-teluk-wondama",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-temanggung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-ternate",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tidore-kepulauan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-timor-tengah-selatan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-timor-tengah-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-toba-samosir",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tojo-una-una",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-toli-toli",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tolikara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tomohon",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-toraja-utara",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-trenggalek",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tual",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tuban",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tulang-bawang-barat",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tulang-bawang",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-tulungagung",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-wajo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-wakatobi",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-waropen",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-way-kanan",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-wonogiri",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-wonosobo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-yahukimo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hilook-yalimo",
+      "score": 70,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
